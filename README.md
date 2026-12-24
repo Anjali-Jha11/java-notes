@@ -1,6 +1,12 @@
 # java-notes
 1 --JDK vs JRE vs JVM---
 
+JDK- JDK is a software development kit used to develop Java applications. It contains the JRE components along with development tools like the Java compiler, debugger, and other utilities.
+
+JRE-JRE is a software package that provides everything required to run Java applications. It includes JVM and Java libraries but does not contain development tools like the Java compiler.
+
+JVM-JVM is a virtual machine that executes Java bytecode. It makes Java platform-independent because the same bytecode can run on different operating systems with their respective JVM implementations.
+
 | Feature | JVM | JRE | JDK |
 |---|---|---|---|
 | Full Form |   Java Virtual Machine |     Java Runtime Environment |    Java Development Kit                         |
